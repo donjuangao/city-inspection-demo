@@ -1,0 +1,21 @@
+{
+ "format": "verify-map/1",
+ "same_repo": true,
+ "note": "city-inspection-demo 的对照表;检查命令在被验的那个提交的一份干净拷贝里跑。改检查:flow connect --line origen 巡检作业 --cmd '<新命令>'",
+ "receipts": {
+  "branch": "claude/verify-receipts"
+ },
+ "run": {
+  "cmd": "git -C \"$VERIFY_IMPL_REPO\" archive \"$VERIFY_IMPL_COMMIT\" | tar -xf - && ( python3 \"$VERIFY_KIT/tools/verify_floor.py\" )",
+  "result_format": "lines",
+  "timeout_s": 600
+ },
+ "groups": [
+  {
+   "name": "city-inspection-demo",
+   "impl": [
+    "."
+   ]
+  }
+ ]
+}
