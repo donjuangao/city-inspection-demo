@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-05T03:51:30Z",
+ "format": "verify-receipt/1",
+ "group": "city-inspection-demo",
+ "inputs": {
+  "exam_commit": "8fefb68f1dc06e0ee846f61e87f586cf6c901789",
+  "impl_commit": "8fefb68f1dc06e0ee846f61e87f586cf6c901789",
+  "map": "900ec6364231626d"
+ },
+ "key": "575bcb0b315243c9ebfdcc3f5d04e8622d406dfdd5dbdecefda98da93089af75",
+ "result": {
+  "exit_code": 0,
+  "failed": 0,
+  "failed_lines": [],
+  "failed_names": [],
+  "fingerprint": "sha256:3f2beadd81a1aa96d85f3b556bf70fff8489d588dc045d5cabf9c98b48c10b18",
+  "ok": true,
+  "passed": 1
+ },
+ "runner": {
+  "engine": null,
+  "python": "Python 3.13.18",
+  "where": "vm",
+  "who": "routine:verify-city-inspection-demo"
+ },
+ "timing": {
+  "done": 1796442690.3,
+  "prep": 2.1,
+  "run": 0.2,
+  "t0": 1796442688.1
+ }
+}

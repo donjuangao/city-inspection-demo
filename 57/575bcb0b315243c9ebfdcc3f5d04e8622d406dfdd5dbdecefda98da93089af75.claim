@@ -1,8 +1,0 @@
-{
- "at": "2026-12-05T03:51:28Z",
- "format": "verify-claim/1",
- "item": "city-inspection-demo",
- "key": "575bcb0b315243c9ebfdcc3f5d04e8622d406dfdd5dbdecefda98da93089af75",
- "where": "vm",
- "who": "routine:verify-city-inspection-demo"
-}
